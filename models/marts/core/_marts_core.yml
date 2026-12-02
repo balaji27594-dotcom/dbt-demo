@@ -52,3 +52,6 @@ models:
         tests: [unique, not_null]
       - name: category
         tests: [not_null]
+
+  - name: order_metrics
+    description: "Native Databricks metric view over fct_orders, with order count, distinct customers, revenue, average order value, and units by date, status, and country."
