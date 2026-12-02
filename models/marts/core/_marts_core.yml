@@ -54,15 +54,4 @@ models:
         tests: [not_null]
 
   - name: order_metrics
-    description: "Example metrics view: order counts, distinct customers, revenue, average order value, and units grouped by date, status, and customer country."
-    columns:
-      - name: order_date
-        tests: [not_null]
-      - name: status
-        tests: [not_null]
-      - name: customer_country
-        tests: [not_null]
-      - name: order_count
-        tests: [not_null]
-      - name: total_revenue
-        tests: [not_null]
+    description: "Native Databricks metric view over fct_orders, with order count, distinct customers, revenue, average order value, and units by date, status, and country."
